@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "baseline_commit": "daa798605f916a4a0cb87e0e6c3f7c7ea3b2f301",
+  "scope": "Remove template source and assets unreachable from application entry points and all frontend tests.",
+  "removed_files": 113,
+  "removed_bytes": 7616774,
+  "retained_source_files": 221,
+  "retained_test_files": true,
+  "unresolved_local_imports_after_cleanup": 0,
+  "unknown_dynamic_imports_found": 0,
+  "verification": {
+    "node": "24.18.0",
+    "vite": "8.0.3",
+    "vite_react_plugin": "6.0.1",
+    "production_build_passed_before_and_after": true,
+    "production_files": 49,
+    "all_production_file_sha256_identical": true,
+    "direct_jest_tests_passed_before_and_after": 12,
+    "direct_jest_tests_failed_before_and_after": 1,
+    "individual_test_statuses_unchanged": true,
+    "preexisting_test_failure": "RunDetails test does not provide QueryClientProvider.",
+    "npm_test_preexisting_blocker": "react-scripts rejects simultaneous tsconfig.json and jsconfig.json.",
+    "fresh_newer_vite_preexisting_blocker": "A fresh install resolved Vite 8.4.1 and failed to resolve App before cleanup; comparison used the declared minimum Vite 8.0.3. No dependency manifests were changed."
+  },
+  "preserved": ["active routes", "all tests", "public icons and manifest", "deployment configuration", "licenses"],
+  "live_server_modified": false,
+  "browser_integration_test_run": false,
+  "recovery": "Deleted files remain recoverable from the baseline commit."
+}
